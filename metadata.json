@@ -1,0 +1,7 @@
+{
+  "name": "HackMate - Gemini Hackathon Co-Pilot",
+  "description": "A comprehensive AI co-pilot for hackathon teams to plan, build, debug, and pitch their projects using Gemini 3.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
